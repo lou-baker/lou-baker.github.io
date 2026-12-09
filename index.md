@@ -15,9 +15,9 @@ page_url:  # only include this variable if you aren't building the page to your 
 favicon: /assets/ico/favicon.ico
 
 # social media
-# twitter_username:  LuciJBaker # your twitter handle
-# github_username:  lucibaker # your github username
-# linkedin: lucibaker # the part after ("https://www.linkedin.com/in/...")
+# twitter_username:   # your twitter handle
+# github_username:   # your github username
+# linkedin:  # the part after ("https://www.linkedin.com/in/...")
 # facebook_username: <-- your facebook username (the part after "https://www.facebook.com/...")
 # google_analytics: <-- your google analytics Tracking ID
 
