@@ -38,7 +38,7 @@ portfolio: research # the heading for your portfolio and title of your YAML file
 # By declaring these variables, you can include a CTA section.
 cta: connect # the heading for your CTA section
 cta_description: please reach out at ljbaker36 at gmail dot com. # a description to be desplayed below the heading and above the content
-# cta_button: mailto:ljbak@uw.edu # a link to an external website or to media
+# cta_button: mailto: # a link to an external website or to media
 # cta_button_label: contact # the label on the button
 
 ---			
@@ -48,4 +48,4 @@ cta_description: please reach out at ljbaker36 at gmail dot com. # a description
 
 I use lab-based experiments to study how particles move in turbulent flows. 
 
-My postdoc research in the Environmental Fluid Mechanics group at the University of Washington focuses on the **[vertical mixing and orientation of microplastics](https://www.me.washington.edu/news/article/2022-07-29/how-do-microplastics-behave-ocean-surface)** in wind-driven waves and turbulence in the ocean surface boundary layer. I received my PhD in Aerospace Engineering & Mechanics from the University of Minnesota, where I explored fluid-particle interactions in turbulence. 
+My postdoc research at the University of Washington focuses on the **[vertical mixing and orientation of microplastics](https://www.me.washington.edu/news/article/2022-07-29/how-do-microplastics-behave-ocean-surface)** in wind-driven waves and turbulence in the ocean surface boundary layer. I received my PhD in Aerospace Engineering & Mechanics from the University of Minnesota, where I explored fluid-particle interactions in turbulence. 
